@@ -6,7 +6,7 @@ _$ git commit --amend_
 
 When we run _$ git commit --amend_, a brand new commit is created just like in SVN. However, the difference here, is that Git mimics the updating of the original commit and on the face of it this is how it appears to the user. 
 
-**Git does this by re-routing to the updated commit.** 
+**Git does this by re-routing to the new commit which includes the amends.** 
 
 This means that under graph theory the original commit is no longer reachable. It is not yet lost, but there is no longer a path to it within our timeline. The path now points to our new updated commit. 
 
