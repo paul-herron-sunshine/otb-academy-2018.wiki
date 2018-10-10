@@ -22,7 +22,8 @@ We can view unreachable commits by issuing a file system check command and passi
 
 _$ git fsck --unreachable_
 
-Since the --amend flag creates a new commit, we should never perform this on a public branch as it can easily lead to complex synchronisation issues and merge conflicts. It can however be a useful tool to make minor updates on your own branch and preserve a clean timeline. 
+Since the --amend option creates a new commit, we should never perform this on a public branch as it can easily lead to complex synchronisation issues and merge conflicts. It can however be a useful tool to make minor updates on your own branch and preserve a clean timeline. 
 
+As a useful side note on the _--amend option_, we can preserve the original commit message by passing in _--no-edit_. This can save us from re-writing the original message. 
 
 
