@@ -2,7 +2,7 @@ Something in [http://think-like-a-git.net/sections/graphs-and-git/garbage-collec
 
 The author goes on to address this exact scenario himself, and suggests that Git holds the solution:
 
-**Git commit --amend**
+_$ git commit --amend_
 
 When we run _$ git commit --amend_, a brand new commit is created just like in SVN. However, the difference here, is that Git mimics the updating of the original commit and on the face of it this is how it appears to the user. 
 
